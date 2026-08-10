@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women's Bracelet</title>
+</head>
+
+<body>
+
+<script>
+
+// Remove existing content
+document.body.innerHTML = "";
+
+
+// ===============================
+// BRACELET IMAGE
+// ===============================
+
+let img = document.createElement("img");
+
+img.src = "https://i.pinimg.com/474x/58/62/1b/58621b4f752599ffb5994eb327d7df6a.jpg";
+
+img.style.width = "300px";
+img.style.height = "300px";
+img.style.objectFit = "cover";
+
+
+// ===============================
+// PRODUCT TITLE
+// ===============================
+
+let title = document.createElement("h1");
+
+title.innerText = "Women's Stylish Bracelet";
+
+title.style.fontSize = "45px";
+title.style.marginTop = "30px";
+
+
+// ===============================
+// PRODUCT DESCRIPTION
+// ===============================
+
+let description = document.createElement("p");
+
+description.innerText =
+    "Beautiful girls bracelet with an elegant design. Perfect for casual and party wear.";
+
+description.style.fontSize = "25px";
+description.style.lineHeight = "1.5";
+
+
+// ===============================
+// PRODUCT PRICE
+// ===============================
+
+let price = document.createElement("h2");
+
+price.innerText = "₹1000";
+
+price.style.fontSize = "35px";
+price.style.marginTop = "20px";
+
+
+// ===============================
+// COUPON BUTTON
+// ===============================
+
+let button = document.createElement("button");
+
+button.innerText = "Apply Coupon";
+
+button.style.fontSize = "20px";
+button.style.padding = "10px 20px";
+button.style.cursor = "pointer";
+
+
+// ===============================
+// BUTTON FUNCTION
+// ===============================
+
+button.onclick = function () {
+
+    alert("Coupon Applied!");
+
+};
+
+
+// ===============================
+// ADD ELEMENTS TO WEBPAGE
+// ===============================
+
+document.body.appendChild(img);
+
+document.body.appendChild(title);
+
+document.body.appendChild(description);
+
+document.body.appendChild(price);
+
+document.body.appendChild(button);
+
+</script>
+
+</body>
+</html>
